@@ -54,6 +54,6 @@ Pilote écrit à la main pour le scanner USB **Brother DS-720D** (`VID_04F9&PID_
 - Répondre en français, de façon pédagogique : expliquer chaque action au fil de l'eau. Code commenté en français.
 - Claude écrit le code, retient le meilleur choix et justifie en commentaire pourquoi (et pourquoi pas les autres options). Signaler tout palliatif comme tel.
 - Une étape à la fois, vérifiée sur le vrai scanner avant la suivante. Grosse étape : sous-étapes taguées, plan relu avant le « go ».
-- Un commit par sous-étape, identité `David Morvan <morvan.david.44@gmail.com>`. Ne commiter qu'après avoir lu le résultat des tests, jamais dans une commande qui enchaîne test et commit.
-- Relecture de fond avant le premier push de chaque étape. David pousse lui-même ; push forcé seulement avec `--force-with-lease=main:<hash>`.
+- Un commit par sous-étape. Identité `David Morvan <3023737+Movida@users.noreply.github.com>` à partir de l'étape 8 : le dépôt est public, l'adresse noreply évite d'y exposer l'e-mail personnel. Les étapes 1 à 7 sont signées avec l'ancienne adresse ; on ne réécrit pas l'historique. Ne commiter qu'après avoir lu le résultat des tests, jamais dans une commande qui enchaîne test et commit.
+- Relecture de fond avant le premier push de chaque étape (skill `fin-d-etape`). Livraison : règle commune de l'atelier (skill `atelier:livrer-une-pr`) : branche de travail, PR proposée à l'intégrateur ; seule l'entrée dans `main` attend David, qui fusionne. Propre au projet : push forcé seulement avec `--force-with-lease=main:<hash>`.
 - En fin d'étape : mettre à jour `CLAUDE.md` et `HISTORIQUE.md`.
