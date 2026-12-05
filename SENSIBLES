@@ -1,0 +1,30 @@
+# SENSIBLES du Pilote scanner (Movida/ds720d-scan), posé par briques/integrateur/basculer.sh miroir
+# depuis Movida/architecte : briques/integrateur/sensibles/ds720d-scan. Ses essais passent par
+# le banc de l'hôte (.github/essais.sh), GitHub Actions étant refusé. Le code se construit sous
+# Windows (MSVC, WDK) : le banc Linux ne joue que ce que essais.sh sait jouer sans eux.
+#
+# L'intégrateur le lit sur main : un changement qui touche un chemin listé ici demande le
+# go de David. CLAUDE.md du dépôt (« Sécurité matérielle ») : aucune commande nouvelle au scanner,
+# aucun pilote, signature ni réglage d'administration sans l'accord de David.
+
+[verrou]
+# Ce qui décide de la garde, et ce qui part au noyau ou pose la signature : la liste elle-même,
+# les essais, le pilote noyau, son paquet et sa signature, la bascule WinUSB, l'administration de la VM.
+/SENSIBLES
+/.github/
+/noyau/
+/src/bascule_winusb.c
+/banc/vm/
+
+[lot]
+# Les règles du projet, la construction, et les barrières qui décident de ce qui part au scanner :
+# chaque changement attend le go de David.
+/CLAUDE.md
+/.claude/
+/README.md
+/Makefile
+/construire.cmd
+/src/permis.c
+/src/permis.h
+/src/bot.c
+/src/tunnel.c
